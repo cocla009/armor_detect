@@ -1,0 +1,20 @@
+# Training / Stage 1 + Stage 2 / ONNX / smoke-test requirements (Step 3)
+# Install (CPU-only PyTorch is sufficient for smoke tests; use CUDA wheels on a GPU machine):
+#   uv pip install --python .venv/bin/python -r requirements_train.txt
+# or:
+#   pip install -r requirements_train.txt
+#
+# If torch / ultralytics / onnx are missing, the tools print an actionable install hint:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install ultralytics onnx onnxruntime pyyaml pytest
+
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=9.0
+PyYAML>=6.0
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.3
+onnx>=1.14
+onnxruntime>=1.16  # optional; used to verify exported ONNX / latency benchmark if available
+pytest>=7.0

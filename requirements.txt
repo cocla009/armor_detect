@@ -1,0 +1,14 @@
+# requirements for tools/prepare_keyframes.py
+# Install: pip install -r requirements.txt
+numpy>=1.24
+Pillow>=9.0
+
+# Recommended video decoding backend (PyAV bundles FFmpeg; supports HEVC 8/10-bit 4:2:0)
+av>=12.0
+
+# Fast image encode / Laplacian blur metric (optional but strongly recommended)
+opencv-python-headless>=4.8
+
+# Optional fallback decoding backends (any ONE usable decoder is enough):
+# decord>=0.6.0
+# system ffmpeg/ffprobe:  sudo apt-get install -y ffmpeg

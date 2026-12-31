@@ -1,0 +1,16 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated artifacts (keyframes, labels, datasets, QA grids, training runs)
+outputs/
+
+# Pretrained base weights
+weights/
+
+# Local raw videos & reference pictures
+data/
+picture/
